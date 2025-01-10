@@ -11,4 +11,28 @@
 - use `_TOC_` to place table of contents or `_NOTOC_`
 - copywrite with `{{CC-BY}}`
 
-CC-BY
+### Keeping a Course Journal
+rules:
+- do not include any material from elsewhere without reference
+- do not fabricate material
+- Note: Only journal entries that were written concurrently with the activity they describe will be evaluated for credit.
+- Note: All journal pages on the Student Wiki—like all other submitted material—must contain a {{CC-BY}} template.
+
+reminders:
+- write notes informally in point form
+- write in parallel with actual activity
+- add headers like 1.1, 1.2 etc. in reverse chronological order so that more recent stuff is at the top
+- state objective
+- estimate duration of experiment, record start/end time
+
+### what to actually document
+- document procedure, concisely yet in detail
+- document results, separate static results (eg. Genbank accession number) vs. variable results (eg. BLAST search results against database can change)
+- document analysis
+- for variable results, paste matches relevant to conclusions
+-conclude things, infer from results
+- add cross references
+
+### preparation of stereo views
+- highlight residues of interest
+-
