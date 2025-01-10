@@ -136,8 +136,6 @@ writeLines(mySIF, OUT)
 {{CC-BY}}
 
 <!-- END -->
-
-
 ## Intro
 - Name: Koji Wong
 - Programs: Bioinformatics & Computational Biology Specialist + Computer Science Specialist
