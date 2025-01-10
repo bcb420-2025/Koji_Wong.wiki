@@ -27,7 +27,7 @@ skipping /var/run/s6/container_environment/RSTUDIO_VERSION
 [services.d] done.
 ```
 
-- go to `localhost:8787` in browser
+- go to `localhost:8787` in browser, sign in with username `rstudio` and password `changeit`, which can be changed as parameter in docker run command
 <img width="1469" alt="image" src="https://github.com/user-attachments/assets/aa23d00b-92f1-40be-b0ad-ba1a278438f0" />
 
 - create the 5 by 10 matrix with given column names and row names, displayed below
