@@ -1,5 +1,8 @@
 # Getting image on Mac M-chip
 
+- installed docker for M chip macbook
+
+
 - Pulled docker image using command
 `docker pull risserlin/bcb420-base-image:winter2025-arm64`
 
@@ -23,3 +26,6 @@ skipping /var/run/s6/container_environment/RSTUDIO_VERSION
 [services.d] starting services
 [services.d] done.
 ```
+
+- go to `localhost:8787` in browser
+<img width="1469" alt="image" src="https://github.com/user-attachments/assets/aa23d00b-92f1-40be-b0ad-ba1a278438f0" />
