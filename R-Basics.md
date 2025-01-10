@@ -1,1 +1,1 @@
-### Journal//R Basics
+### R Basics
