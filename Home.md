@@ -7,6 +7,6 @@
 ## Journal
 
 ### Prepatory Materials
-- [Course Prep](link)
-- [R Basics](link)
-- [Bioinfo Basics](link)
+- [[Entry 1] ‐ General Course Prep](link)
+- [[Entry 2] ‐ R basics](link)
+- [[Entry 3] ‐ Bioinfo Basics](link)
