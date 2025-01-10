@@ -14,24 +14,23 @@ __TOC__
 {{Vspace}}
 
 
-<h2>About Me</h2>
+=About Me=
 <ul>
 <li>Name: Koji Wong</li>
 <li>Programs: BCB and CS dual specialist</li>
 <li>Email: koji.wong@mail.utoronto.ca</li>
 <li>Hobbies: Cooking/Eating </li>
 
-<h2>Journal</h2>
-<h3>Prepatory Materials</h3>
-<ol>
-<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep">Course Prep</a></li>
-<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/R-basics">R Basics</a></li>
-<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-basics">Bioinfo Basics</a></li>
+=Journal=
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep">Course Prep</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/R-basics">R Basics</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-basics">Bioinfo Basics</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Docker-setup">Docker Setup</a>
 
 ----
 
 <!-- Footnotes -->
-==Notes and References==
+=Notes and References=
 <references />
 
 {{Vspace}}
