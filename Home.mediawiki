@@ -13,6 +13,21 @@ __TOC__
 
 {{Vspace}}
 
+
+<h2>About Me</h2>
+<ul>
+<li>Name: Koji Wong</li>
+<li>Programs: BCB and CS dual specialist</li>
+<li>Email: koji.wong@mail.utoronto.ca</li>
+<li>Hobbies: Cooking/Eating </li>
+
+<h2>Journal</h2>
+<h3>Prepatory Materials</h3>
+<ol>
+<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep">Course Prep</a></li>
+<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/R-basics">R Basics</a></li>
+<li><a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-basics">Bioinfo Basics</a></li>
+
 ----
 
 <!-- Footnotes -->
@@ -29,15 +44,3 @@ __TOC__
 {{CC-BY}}
 
 <!-- END -->
-## Intro
-- Name: Koji Wong
-- Programs: Bioinformatics & Computational Biology Specialist + Computer Science Specialist
-- Email: koji.wong@mail.utoronto.ca
-- Hobbies: Eating/Cooking
-
-## Journal
-
-### Prepatory Materials
-- [[Entry 1] ‐ General Course Prep](https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep)
-- [[Entry 2] ‐ R basics](https://github.com/bcb420-2025/Koji_Wong/wiki/R-Basics)
-- [[Entry 3] ‐ Bioinfo Basics](https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-Basics)
