@@ -29,3 +29,16 @@ skipping /var/run/s6/container_environment/RSTUDIO_VERSION
 
 - go to `localhost:8787` in browser
 <img width="1469" alt="image" src="https://github.com/user-attachments/assets/aa23d00b-92f1-40be-b0ad-ba1a278438f0" />
+
+- create the 5 by 10 matrix with given column names and row names, displayed below
+<img width="777" alt="image" src="https://github.com/user-attachments/assets/4e7e728b-27d8-4b09-a255-536731363a73" />
+
+- to calculate fold change, divide mutant value by control value
+```
+> fold_change <- rowMeans(mat[, 1:5]) / rowMeans(mat[, 6:10])
+> fold_change
+    gene1     gene2     gene3     gene4 
+1.2714932 1.0727273 1.2680851 0.8194946 
+    gene5 
+1.0857143 
+```
