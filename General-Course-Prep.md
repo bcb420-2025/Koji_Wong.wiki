@@ -11,4 +11,4 @@
 - use `_TOC_` to place table of contents or `_NOTOC_`
 - copywrite with `{{CC-BY}}`
 
-{{CC-BY}}
+CC-BY
