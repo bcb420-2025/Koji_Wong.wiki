@@ -1,5 +1,7 @@
 # Docker setup
 
+Dockerfile, docker commands, and Rstudio file located in https://github.com/bcb420-2025/Koji_Wong/tree/main/docker_setup
+
 - installed docker for M chip macbook
 
 
