@@ -36,3 +36,8 @@ reminders:
 ### preparation of stereo views
 - highlight residues of interest
 -
+
+### Plagiarism
+- [Full Disclosure Policy](https://bcb420-2025.github.io/General_course_prep/plagiarism.html):
+    - if it's not your own new idea it has a source
+    - all sources must be referenced
