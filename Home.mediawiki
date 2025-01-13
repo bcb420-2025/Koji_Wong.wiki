@@ -22,7 +22,7 @@ __TOC__
 <li>Hobbies: Cooking/Eating </li>
 
 =Journal=
-#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep">Course Prep</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/General-Course-Prep">Course Prep & Plagiarism</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/R-basics">R Basics</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-basics">Bioinfo Basics</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Docker-setup">Docker Setup</a>
