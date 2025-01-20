@@ -6,7 +6,7 @@
 - datetime ended:
 
 ## Task 1
-- [ ] read introductory notes on abstractions
+- [x] read introductory notes on abstractions
 - [ ] design abstraction
 
 ## Abstractions reading
