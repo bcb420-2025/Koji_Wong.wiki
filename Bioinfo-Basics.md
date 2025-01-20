@@ -40,6 +40,35 @@
 
 ## Storing Data
 - estimated completion: 1 hour
-- number of hours worked: 
+- number of hours worked: 13 min
 - datetime started: 13:30 Jan 20
+- datetime ended: 13:43 Jan 20
+
+### Task 2
+- [x] read notes on storing data for bioinformatics
+
+### Notes
+- have to think about growth of projects, how to store data efficiently
+- Spreadsheets
+    - excel does not scale well and requires queries
+    - may as well use efficient programming language
+- R
+    - can import data
+    - store data in R
+    - or connect to relational database
+- SQL
+    - much more scalable
+    - handles concurrent requests (multiple users)
+    - atomic, consistent, isolated, and durable (ACID)
+
+### Task 3
+- [ ] open RStudio and load ABC-units R project
+- [ ] tools -> version control -> pull branches
+- [ ] init()
+- [ ] open BIN-Storing_data.R and follow instructions
+
+## Bioinformatics Databases
+- estimated completion: 15 min
+- number of hours worked:
+- datetime started: 
 - datetime ended: 
