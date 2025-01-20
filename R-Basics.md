@@ -1,5 +1,7 @@
 # R Basics
+Course Journal for R Basics
 
+# Setup and Packages
 ## Tasks
 - [x] install R
 - [x] install Rstudio
