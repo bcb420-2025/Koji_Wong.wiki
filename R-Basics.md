@@ -7,7 +7,7 @@ Course Journal for R Basics
 - [x] install Rstudio
 - [x] install Docker (done in docker tutorial)
 - [x] run R in Docker (done in docker tutorial)
-- [ ] understand R packages
+- [x] understand R packages
 
 ## Packages
 - packages are a collection of code, documentation, and sample data
@@ -72,5 +72,10 @@ if (! requireNamespace("seqinr", quietly = TRUE)) {
 }
 ```
 
+## Script vs Console
+- console: efficient, quick, but lose info after session
+- for lab use script with comments, reproducible results
+
 ## R Syntax
-- 
+Task 11
+- [ ] try running commands in R console
