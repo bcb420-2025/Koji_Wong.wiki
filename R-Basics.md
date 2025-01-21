@@ -86,7 +86,6 @@ seq(from=2, to=6, by=2)
 '''
 
 ## Vectors
-```
 v <- c(1, 2, 3, 4)
 # accessing item by index
 v[1]
