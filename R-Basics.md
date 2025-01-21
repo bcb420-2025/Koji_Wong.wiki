@@ -162,7 +162,25 @@ plasmidData[2, ]
 # remove row
 plasmidData[-2:-3, ] # only gets rows 1, 4, 5
 
+# add new column
+plasmidData$newCol <- plasmidData$Size + 1
+
 ```
 
 ## Lists
-- 
+- do not care about type like data frames
+- can store any object
+- can be indexed like data frames
+
+## Subsetting
+```
+# order returns indices in order of values, ordered by increasing values by default
+PlasmidData[order(plasmidData$Size, ]
+[1] 1 3 2
+
+# grep returns indices in vector x that match pattern
+grep("T", c("One", "Two", "Three"))
+[1] 2 3
+
+```
+
