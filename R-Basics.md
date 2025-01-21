@@ -184,3 +184,68 @@ grep("T", c("One", "Two", "Three"))
 
 ```
 
+## if/else
+```
+if (cond1) {
+    command
+} 
+else if (cond2) {
+    command
+} 
+else {
+    command
+}
+```
+
+## conditional expressions
+```
+# expressions
+! not
+== equals
+!= not equals
+<
+> 
+<= leq
+>= geq
+
+# functions
+* all - are all values in the set TRUE
+* any - are any of the values in the set TRUE
+* exists - does the object exist
+* is.character - is the object of type character
+* is.factor - is the object of type factor
+* is.integer - is the object of type integer
+* is.null - is the object null
+* is.na - is the object NA
+* is.nan - is the object infinite.
+* is.numeric - is the object of type numeric
+* is.unsorted - is the object sorted
+* is.vector - is the object of type vector
+```
+
+## Loops
+- use vectorized function when applicable rather than looping over rows of data frame (eg. sqrt(data)
+```
+# for-loops like python
+for (i in 1:10) {
+}
+
+# while loops
+while(cond1 && cond2) {
+    code
+}
+```
+
+## Functions
+```
+# get function implementation by typing fn name without parentheses
+ifelse
+
+# writing functions
+fnName <- function(arg1, arg2) {
+    # <documentation>
+    result <- arg1 + arg2
+    return(result)
+}
+
+```
