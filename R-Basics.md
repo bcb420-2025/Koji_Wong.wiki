@@ -76,6 +76,94 @@ if (! requireNamespace("seqinr", quietly = TRUE)) {
 - console: efficient, quick, but lose info after session
 - for lab use script with comments, reproducible results
 
-## R Syntax
+# R Syntax
 Task 11
 - [ ] try running commands in R console
+
+```
+# Generate sequence
+seq(from=2, to=6, by=2)
+'''
+
+## Vectors
+```
+v <- c(1, 2, 3, 4)
+# accessing item by index
+v[1]
+1
+
+# adding item
+v[5] <- 5
+
+# check length
+length(v)
+5
+```
+
+## Vector Operations
+
+Doing operations on a vector applies to all in parallel
+```
+# parallel functions
+> v + 1
+2 3 4 5 6
+
+# change dimension
+( a <- 1:12 )
+##  [1]  1  2  3  4  5  6  7  8  9 10 11 12
+> dim(a) <- c(2,6)
+> a
+##      [,1] [,2] [,3] [,4] [,5] [,6]
+## [1,]    1    3    5    7    9   11
+## [2,]    2    4    6    8   10   12
+
+# bind rows or columns
+> a
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,]    1    3    5    7    9   11
+[2,]    2    4    6    8   10   12
+> b <- 13:18
+> rbind(a, b)
+  [,1] [,2] [,3] [,4] [,5] [,6]
+     1    3    5    7    9   11
+     2    4    6    8   10   12
+b   13   14   15   16   17   18
+
+> cbind(a, c(99, 98))
+     [,1] [,2] [,3] [,4] [,5] [,6] [,7]
+[1,]    1    3    5    7    9   11   99
+[2,]    2    4    6    8   10   12   98
+```
+
+## Data Frames
+```
+# load in data
+( plasmidData <- read.table(
+                    file.path("data_files","plasmidData.tsv"),
+                    sep="\t",
+                    header=TRUE,
+                    stringsAsFactors = FALSE) )
+
+# check data
+objectInfo(plasmidData)
+
+# number rows/cols
+nrow(plasmidData)
+ncol(plasmidData)
+
+# Retrieve column
+plasmidData[ ,2] # by index
+plasmidData[ ,"Size"] # by name
+plasmidData$Size
+
+# Retrieve row
+plasmidData["pBR322", ]
+plasmidData[2, ]
+
+# remove row
+plasmidData[-2:-3, ] # only gets rows 1, 4, 5
+
+```
+
+## Lists
+- 
