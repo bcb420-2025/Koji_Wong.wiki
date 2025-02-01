@@ -1,7 +1,7 @@
 # Choosing a dataset
 - short read RNASeq
 - types of parameters to consider:
-    - # samples
+    - number of samples
     - sample preparation
     - read depth (number sequence reads/sample)
     - read lengths (need to be able to identify transcript with certainty)
