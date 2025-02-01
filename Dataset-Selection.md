@@ -24,8 +24,6 @@
 
 ## RNA Seq Expression Analysis
 - FASTQ File (already done) -> align/assemble (already done) -> quantify -> model
-<img width="961" alt="image" src="https://github.com/user-attachments/assets/d1f0a675-94dd-4c52-b16c-1cd3f26946d6" />
-
     - eg. RSEM, CuffLinks, MMSeq, HTSeq (HTSeq mostly used)
 - can get more transcripts for a longer gene, want to normalize
 - RPKM/FPKM reads/fragments per kilobase million
