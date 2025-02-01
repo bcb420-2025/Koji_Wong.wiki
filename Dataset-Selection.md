@@ -6,6 +6,7 @@
     - read depth (number sequence reads/sample)
     - read lengths (need to be able to identify transcript with certainty)
     - paired end vs single end reads, single is usually fine
+- Requirements: inhuman and RNASeq
 
 # RNASeq Analysis
 
@@ -30,7 +31,7 @@
     - gets reads per gene but also read depth
 - raw counts
 
-# For assignment
+## For assignment
 - know whether they are raw counts/normalized
 - find a dataset and clean it
 - ensure identifiers are in correct format for downstream analysis
