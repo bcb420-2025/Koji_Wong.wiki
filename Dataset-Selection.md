@@ -1,12 +1,21 @@
 # Choosing a dataset
 - short read RNASeq
+- don't use raw data, should be aligned already
 - types of parameters to consider:
     - number of samples
     - sample preparation
     - read depth (number sequence reads/sample)
     - read lengths (need to be able to identify transcript with certainty)
     - paired end vs single end reads, single is usually fine
-- Requirements: inhuman and RNASeq
+- Requirements: in human and RNASeq
+
+## Searching on GEO
+- profiling by high throughput sequencing
+- supplementary file
+- organism: homo sapiens
+- must have publication, check citation inside link
+- sample count, eg. 5 to 1000
+- publication date, recent is better
 
 # RNASeq Analysis
 
