@@ -1,4 +1,4 @@
-# Choosing a dataset
+# Requirements for choosing a dataset
 - short read RNASeq
 - don't use raw data, should be aligned already
 - types of parameters to consider:
@@ -8,6 +8,20 @@
     - read lengths (need to be able to identify transcript with certainty)
     - paired end vs single end reads, single is usually fine
 - Requirements: in human and RNASeq
+- Personal aspects to look for:
+    - cancer
+    - something with gut microbiome
+
+# Searching on GEO
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/4e101c97-a14c-4c9e-9ef1-dbefc63f5b02" />
+- searched for RNA-seq on GEO, filtered by:
+    - organism: homo sapiens
+    - study type: expression profiling by high throughput sequencing
+    - publication date: within 1 year
+    - supplementary files: default + TXT files
+- found one dataset
+<img width="677" alt="image" src="https://github.com/user-attachments/assets/0874291b-5822-4922-a6b8-0b936e07e944" />
+
 
 ## Searching on GEO
 - profiling by high throughput sequencing
