@@ -23,9 +23,9 @@
 - found one dataset
 
 <img width="677" alt="image" src="https://github.com/user-attachments/assets/0874291b-5822-4922-a6b8-0b936e07e944" />
+
 - dataset was invalid due to only having raw data
-- found one more dataset
-- dataset was invalid due to not having enough duplicates
+- found one more datase which was invalid due to not having enough duplicates
 - added "rep 3" to search bar to help narrow down results with more replicates
 - found a dataset for breast cancer "Elevated GRHL2 imparts plasticity in estrogen receptor positive breast cancer cells [RNA-seq]"
 - dataset contains 15 samples with 5 replicates and 3 conditions (GFP negative, GFP positive, and negative control)
