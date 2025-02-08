@@ -26,8 +26,10 @@ __TOC__
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/R-basics">R Basics</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Bioinfo-basics">Bioinfo Basics</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Docker-setup">Docker Setup</a>
+
+## Assignment 1
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Dataset-selection">Dataset Selection</a>
-#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Dataset-selection">Dataset Selection</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Cleaning-Dataset">Cleaning Dataset</a>
 ----
 
 <!-- Footnotes -->
