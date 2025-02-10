@@ -5,11 +5,11 @@ GEO Reference: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272061
 TODO
 
 Pre-preparation
-- [ ] read paper
-- [ ] understand how control and test data was obtained
+- [x] read paper
+- [x] understand how control and test data was obtained
 
 Cleaning and preparing the data
-- [ ] download data using GEOquery bioconductor package
+- [x] download data using GEOquery bioconductor package
 - [ ] compute overview statistics to assess data quality for both control and test conditions
 - [ ] map rows to HUGO gene symbols
 - [ ] clean dataset, remove any outliers with measurement errors
@@ -26,3 +26,38 @@ Report
 - Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
 - How did you handle replicates?
 - What is the final coverage of your dataset?
+
+## Getting the data
+Downloaded data within R using GEOQuery Package
+```
+# Getting expression data
+sfilenames = GEOquery::getGEOSuppFiles(data_set_geoid, fetch_files = FALSE)
+# only have one file to download from GEO, choose the first
+raw_data_file <- sfilenames$fname[1]
+# file directory to store data in
+download_dir <- file.path(getwd(), "data")
+if (!dir.exists(download_dir)) {
+  dir.create(download_dir)
+}
+file_path <- file.path(download_dir, data_set_geoid, raw_data_file)
+if (!file.exists(file_path)) {
+  GEOquery::getGEOSuppFiles(
+    data_set_geoid,
+    filter_regex = raw_data_file,
+    baseDir = download_dir,
+    fetch_files = TRUE
+  )
+}
+```
+
+Had to untar the downloaded file
+```
+# decompressing files
+extract_path = file.path(download_dir, "extracted")
+download_path = file.path(download_dir, "GSE272061", raw_data_file)
+untar(download_path, exdir=extract_path)
+```
+
+Trying to read in the data, inside the tar file was the 15 sample data counts. Must aggregate these into a single table
+- want to make columns control and rows the genes
+- clean up by removing any genes without counts
