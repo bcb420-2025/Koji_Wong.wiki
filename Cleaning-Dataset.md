@@ -27,6 +27,13 @@ Report
 - How did you handle replicates?
 - What is the final coverage of your dataset?
 
+## Paper notes
+- high levels of GRHL2 contribute to worse outcomes for patients with breast cancer tumours that express estrogen receptor (ER)
+- high GRHL2 promotes both epithelial and mesenchymal phenotypes
+- investigate effects of high levels of GRHL2 in ER-positive breast cancere cells, created an overexpression model in MCF7 cells in which GRHL2-GFP fusion protein produced upon induction with doxycycline (Dox)
+- RNA-seq performed on GFP-positive, GFP-negative, and control cells not treated with Dox
+- differential expression analysis performed with DESeq
+
 ## Getting the data
 Downloaded data within R using GEOQuery Package
 ```
@@ -59,5 +66,89 @@ untar(download_path, exdir=extract_path)
 ```
 
 Trying to read in the data, inside the tar file was the 15 sample data counts. Must aggregate these into a single table
-- want to make columns control and rows the genes
-- clean up by removing any genes without counts
+- [x] want to make columns control and rows the genes
+- [ ] clean up by removing any genes without counts
+
+Got the data from each sample file individually and aggregated all relevant count data
+```
+# List all .gz files in the directory
+gz_files <- list.files(extracted_dir, pattern = "\\.gz$", full.names = TRUE)
+# Initialize a list to store the last columns
+last_columns <- list()
+row_names <- NULL
+# Loop through each .gz file
+for (file in gz_files) {
+  # Print the current file being processed
+  cat("Processing file:", file, "\n")
+  
+  # Read the .gz file
+  data <- tryCatch(
+    {
+      read.table(gzfile(file), header = TRUE, sep = "\t", stringsAsFactors = FALSE)
+    },
+    error = function(e) {
+      cat("Error reading file:", file, "\n")
+      cat("Error message:", e$message, "\n")
+      return(NULL)
+    }
+  )
+  # Skip if the file couldn't be read
+  if (is.null(data)) {
+    next
+  }
+  # Check if the data has at least one column
+  if (ncol(data) > 0) {
+    # Extract the last column
+    last_column <- data[, ncol(data)]
+    
+    # Extract the file name without path and extension
+    file_name <- tools::file_path_sans_ext(basename(file))
+    
+    # Clean up the file name to match the p{number}-{condition} format
+    # Eg: "GSM123_p8-GFPnegative.counts" -> "p8-GFPnegative"
+    col_name <- sub("^[^_]*_", "", file_name)
+    col_name <- sub("\\.counts\\.txt$", "", col_name)
+    
+    # Store the last column in the list, using the cleaned-up name as the key
+    last_columns[[col_name]] <- last_column
+    
+    # Store the row names (only once, assuming all files have the same row names)
+    if (is.null(row_names)) {
+      row_names <- data[, "Geneid"]
+    }
+    
+  } else {
+    cat("File has no columns:", file, "\n")
+  }
+}
+max_length <- max(sapply(last_columns, length))
+last_columns <- lapply(last_columns, function(col) {
+  if (length(col) < max_length) {
+    c(col, rep(NA, max_length - length(col)))
+  } else {
+    col
+  }
+})
+count_matrix <- do.call(cbind, last_columns)
+# Convert to a data frame
+count_matrix <- as.data.frame(count_matrix)
+# Add row names to the data frame
+rownames(count_matrix) <- row_names
+
+# Printing out the data
+cat(
+  c(
+    sprintf("Summary of Count Matrix"),
+    sprintf("number of genes: %d", nrow(count_matrix)),
+    sprintf("number of conditions: %d", ncol(count_matrix))
+  ),
+  sep='\n'
+)
+
+# Check if any row names are duplicated
+if (anyDuplicated(rownames(count_matrix)) == 0) {
+  print("All row names are unique.")
+} else {
+  print("There are duplicate row names.")
+}
+```
