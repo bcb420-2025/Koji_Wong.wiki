@@ -17,15 +17,15 @@ Cleaning and preparing the data
 - [ ] normalize data
 
 Report
-- [ ] interpret and document data
-- Why is the dataset of interest to you?
-- What are the control and test conditions of the dataset?
-- How many samples in each of the conditions of your dataset?
-- Were there expression values that were not unique for specific genes? How did you handle these?
-- Were there expression values that could not be mapped to current HUGO symbols?
-- Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
-- How did you handle replicates?
-- What is the final coverage of your dataset?
+- [ ] interpret and document data and answer questions below
+- [ ] Why is the dataset of interest to you?
+- [ ] What are the control and test conditions of the dataset?
+- [ ] How many samples in each of the conditions of your dataset?
+- [ ] Were there expression values that were not unique for specific genes? How did you handle these?
+- [ ] Were there expression values that could not be mapped to current HUGO symbols?
+- [ ] Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
+- [ ] How did you handle replicates?
+- [ ] What is the final coverage of your dataset?
 
 ## Paper notes
 - high levels of GRHL2 contribute to worse outcomes for patients with breast cancer tumours that express estrogen receptor (ER)
