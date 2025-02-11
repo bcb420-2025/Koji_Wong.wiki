@@ -169,3 +169,15 @@ Normalization is an important step in data analysis which can drastically impact
 - implemented in DESeq
 - based on hypothesis that most genes are not differentially expressed too
 - gene based, compares across a gene
+
+Normalized our data using TMM with the edgeR package
+```
+# Create a DGEList object, make sure we use a matrix
+dge <- edgeR::DGEList(counts = as.matrix(filtered_dataset))
+# Calculate TMM normalization factors
+dge <- edgeR::calcNormFactors(dge, method = "TMM")
+# Get normalized counts per million (log2-transformed)
+normalized_counts <- edgeR::cpm(dge, log = TRUE)
+# Convert to a data frame
+normalized_df <- as.data.frame(normalized_counts)
+```
