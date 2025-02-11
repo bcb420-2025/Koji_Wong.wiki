@@ -152,6 +152,10 @@ if (anyDuplicated(rownames(count_matrix)) == 0) {
   print("There are duplicate row names.")
 }
 ```
+## Cleaning our data
+- remove genes with low counts
+- edgeR protocol recommends genes filtered out if they can't be expressed in all samples for any of the conditions
+
 
 ## Normalizing the Data
 Normalization is an important step in data analysis which can drastically impact downstream results. We have to ensure that data fits with the assumptions of normalization methods.
@@ -165,6 +169,3 @@ Normalization is an important step in data analysis which can drastically impact
 - implemented in DESeq
 - based on hypothesis that most genes are not differentially expressed too
 - gene based, compares across a gene
-
-### MA Plots
-- M is ratio of 
