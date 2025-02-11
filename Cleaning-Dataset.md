@@ -152,3 +152,19 @@ if (anyDuplicated(rownames(count_matrix)) == 0) {
   print("There are duplicate row names.")
 }
 ```
+
+## Normalizing the Data
+Normalization is an important step in data analysis which can drastically impact downstream results. We have to ensure that data fits with the assumptions of normalization methods.
+
+### Trimmed Means of M-values (TMM)
+- implemented in edgeR
+- based on hypothesis that most genes are not differentially expressed
+- sample based, compares 2 samples together
+
+### Relative Log Expression (RLE)
+- implemented in DESeq
+- based on hypothesis that most genes are not differentially expressed too
+- gene based, compares across a gene
+
+### MA Plots
+- M is ratio of 
