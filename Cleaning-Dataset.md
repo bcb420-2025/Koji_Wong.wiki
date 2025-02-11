@@ -12,9 +12,9 @@ Cleaning and preparing the data
 - [x] download data using GEOquery bioconductor package
 - [ ] compute overview statistics to assess data quality for both control and test conditions
 - [ ] map rows to HUGO gene symbols
-- [ ] clean dataset, remove any outliers with measurement errors
-- [ ] choose a normalization method
-- [ ] normalize data
+- [x] clean dataset, remove any outliers with measurement errors
+- [x] choose a normalization method
+- [x] normalize data
 
 Report
 - [ ] interpret and document data and answer questions below
