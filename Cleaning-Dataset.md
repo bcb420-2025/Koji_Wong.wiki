@@ -10,22 +10,22 @@ Pre-preparation
 
 Cleaning and preparing the data
 - [x] download data using GEOquery bioconductor package
-- [ ] compute overview statistics to assess data quality for both control and test conditions
-- [ ] map rows to HUGO gene symbols
+- [x] compute overview statistics to assess data quality for both control and test conditions
+- [x] map rows to HUGO gene symbols
 - [x] clean dataset, remove any outliers with measurement errors
 - [x] choose a normalization method
 - [x] normalize data
 
 Report
-- [ ] interpret and document data and answer questions below
-- [ ] Why is the dataset of interest to you?
-- [ ] What are the control and test conditions of the dataset?
-- [ ] How many samples in each of the conditions of your dataset?
-- [ ] Were there expression values that were not unique for specific genes? How did you handle these?
-- [ ] Were there expression values that could not be mapped to current HUGO symbols?
-- [ ] Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
+- [x] interpret and document data and answer questions below
+- [x] Why is the dataset of interest to you?
+- [x] What are the control and test conditions of the dataset?
+- [x] How many samples in each of the conditions of your dataset?
+- [x] Were there expression values that were not unique for specific genes? How did you handle these?
+- [x] Were there expression values that could not be mapped to current HUGO symbols?
+- [x] Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
 - [ ] How did you handle replicates?
-- [ ] What is the final coverage of your dataset?
+- [x] What is the final coverage of your dataset?
 
 ## Paper notes
 - high levels of GRHL2 contribute to worse outcomes for patients with breast cancer tumours that express estrogen receptor (ER)
@@ -180,4 +180,35 @@ dge <- edgeR::calcNormFactors(dge, method = "TMM")
 normalized_counts <- edgeR::cpm(dge, log = TRUE)
 # Convert to a data frame
 normalized_df <- as.data.frame(normalized_counts)
+```
+
+Used biomart to map genes to symbols
+```
+```{r eval=TRUE, message=FALSE}
+# Mapping our data to gene symbols
+ensembl <- biomaRt::useMart("ensembl")
+
+datasets <- biomaRt::listDatasets(ensembl)
+knitr::kable(head(datasets[grep(datasets$dataset,
+                                pattern="sapiens"),]), format="html")
+# Use homo sapiens gene ensembl dataset
+ensembl <- biomaRt::useDataset("hsapiens_gene_ensembl", mart=ensembl)
+# Want to get attributes gene Ids and HGNC symbols
+genes <- unique(rownames(normalized_df))
+# Remove any version numbers
+genes <- gsub("\\..*", "", genes)
+# Check if we have already processed data, very expensive task
+conversion_stash <- "id_conversion.rds"
+if (file.exists(conversion_stash)) {
+  id_conversion <- readRDS(conversion_stash)
+} else {
+  id_conversion <- biomaRt::getBM(
+    attributes = c("ensembl_gene_id", "hgnc_symbol"),
+    filters = "ensembl_gene_id",
+    values = genes,
+    mart = ensembl
+  )
+  saveRDS(id_conversion, conversion_stash)
+}
+```
 ```
