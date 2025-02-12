@@ -67,7 +67,19 @@ untar(download_path, exdir=extract_path)
 
 Trying to read in the data, inside the tar file was the 15 sample data counts. Must aggregate these into a single table
 - [x] want to make columns control and rows the genes
-- [ ] clean up by removing any genes without counts
+- [x] clean up by removing any genes without counts
+
+Removed low count genes using simple R.
+```
+cat(sprintf("Number of genes before filtering: %s", nrow(count_matrix)))
+sample_type_dt <- data.table::data.table(count_matrix)
+min_num_samples <- 16
+# Calculate row sums
+row_sums <- rowSums(count_matrix)
+# Filter rows where row sums are greater than or equal to 20
+filtered_dataset <- count_matrix[row_sums > min_num_samples, ]
+cat(sprintf("Number of genes after filtering low counts: %s", nrow(filtered_dataset)))
+```
 
 Got the data from each sample file individually and aggregated all relevant count data
 ```
