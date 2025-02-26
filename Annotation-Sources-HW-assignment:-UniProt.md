@@ -1,6 +1,7 @@
 # UniProt Knowledgebase (UniProtKB)
 
 1. What sort of data is it? What sort of information does it offer us?
+
 The UniProt Knowledgebase (UniProtKB) provides comprehensive protein sequence and functional information. It is a central repository that contains manually curated and computationally derived data on proteins. The data includes protein sequences from numerous species such as eukaryotes, prokaryotes, viruses. It also includes functional annotations like protein function, structure, post-translational modifications (PTMs), interactions, pathways, and enzyme activities.
 It also maps Gene ontology (GO) terms that describe molecular functions, biological processes, and cellular components. It cross-references to various other databases like PDB, Reactome, and Ensembl. One component of the knowledgebase in particular is UniProtKB/Swiss-Prot, which contains hundreds of thousands of expert manually curated annotations using experimental data. The rest of the 60 million annotations are in the other component UniProtKB/TrEMBL where they are derived from high-throughput sequencing and annotated using an automated rule-based system.
 2. When and where was it published? Was it published?
