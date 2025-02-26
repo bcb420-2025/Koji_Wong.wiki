@@ -1,4 +1,7 @@
-- What sort of data is it? What sort of information does it offer us?
+<ol>
+<li>What sort of data is it? What sort of information does it offer us?</li> 
+<li></li> 
+<li></li> 
 - When and where was it published? Was it published?
 - Is this annotation set updated regularly or is it a static source?
 - Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
