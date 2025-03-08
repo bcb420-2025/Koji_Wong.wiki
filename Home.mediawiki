@@ -28,6 +28,7 @@ __TOC__
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Docker-setup">Docker Setup</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Dataset-selection">A1 - Dataset Selection</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Cleaning-Dataset">A1 - Cleaning Dataset</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Differential-Expression">A2 - Differential Gene Expression</a>
 ----
 
 <!-- Footnotes -->
