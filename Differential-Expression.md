@@ -46,4 +46,9 @@ fit <- glmQLFit(d, model_design)
 qlf.primary_vs_recurrent <- glmQLFTest(fit, coef="sample_type$tumor typeRecurrent")
 kable(topTags(qlf.primary_vs_recurrent), type="html", row.names=TRUE)
 ```
+4. Get results
+
 ```
+qlf_output_hits <- topTags(qlf.primary_vs_recurrent, sort.by = "PValue", n = nrow(normalized_count_data))
+```
+5. Check how many genes pass p-value threshold and correction
