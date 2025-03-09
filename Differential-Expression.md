@@ -24,12 +24,26 @@
 Packages to store data
 - limma, edgeR, DeSeq2
 
-limma
-- uses linear models to define differential expression
-- use MDSplot to look at how samples are clustering
-- eg. patient can be an important factor in clustering
+edgeR
+- uses negative binomial distribution to score data
+- models to use:
+    - exactTest - for models with one factor
+    - Quasi likelihood - used for more complicated models, good for bulk RNASeq experiments
 ```
-# create a model
-model_design <- model.matrix(~sample_type$tumor type)
-model_design[1:5,]
+d = DGEList(counts=filtered_data_matrix, group=sample_type$tumor type)
+```
+
+1. Estimate dispersion
+```
+d <- estimateDisp(d, model_design)
+```
+2. Fit model
+```
+fit <- glmQLFit(d, model_design)
+```
+3. Calculate differential expression using Quasi likelihood model
+```
+qlf.primary_vs_recurrent <- glmQLFTest(fit, coef="sample_type$tumor typeRecurrent")
+kable(topTags(qlf.primary_vs_recurrent), type="html", row.names=TRUE)
+```
 ```
