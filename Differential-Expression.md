@@ -2,8 +2,8 @@
 
 ## TODO
 ### Differential Gene Expression
-- [ ] Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
-- [ ] Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
+- [x] Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
+- [x] Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
 - [ ] Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
 - [ ] Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
 - [ ] Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
@@ -52,3 +52,19 @@ kable(topTags(qlf.primary_vs_recurrent), type="html", row.names=TRUE)
 qlf_output_hits <- topTags(qlf.primary_vs_recurrent, sort.by = "PValue", n = nrow(normalized_count_data))
 ```
 5. Check how many genes pass p-value threshold and correction
+Tested with limma patient + condition and edgeR
+Limma:
+```
+[1] "Number of genes with p > 0.05: 2343"
+[1] "Number of genes that pass correction: 1"
+```
+
+In contrast, edgeR:
+```
+> length(which(qlf_output_hits$table$PValue < 0.05))
+[1] 1683
+> length(which(qlf_output_hits$table$FDR < 0.05))
+[1] 167
+```
+
+so interestingly, less genes pass p-value threshold but more pass correction with edgeR.
