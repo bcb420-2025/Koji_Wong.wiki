@@ -4,7 +4,7 @@
 ### Differential Gene Expression
 - [x] Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
 - [x] Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And Why? How many genes passed correction?
-- [ ] Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
+- [x] Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.
 - [ ] Visualize your top hits using a heatmap. Do you conditions cluster together? Explain why or why not.
 - [ ] Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend
 
