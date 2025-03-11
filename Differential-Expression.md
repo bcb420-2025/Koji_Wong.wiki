@@ -14,11 +14,11 @@
 - [x] How many genesets were returned with what thresholds?
 - [x] Run the analysis using the up-regulated set of genes, and the down-regulated set of genes separately. How do these results compare to using the whole list (i.e all differentially expressed genes together vs. the up-regulated and down regulated differentially expressed genes separately)?
 - [x] Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
-- [ ] If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
+- [x] If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
 
 ### Interpretation
-- [ ] Do the over-representation results support conclusions or mechanism discussed in the original paper?
-- [ ] Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your results.
+- [x] Do the over-representation results support conclusions or mechanism discussed in the original paper?
+- [x] Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your results.
 
 # Lectures
 Packages to store data
