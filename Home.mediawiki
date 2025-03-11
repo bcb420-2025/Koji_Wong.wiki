@@ -32,6 +32,10 @@ __TOC__
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Learning-Gprofiler">HW: Learning GProfiler</a>
 ----
 
+=Assignments=
+#<a href="https://github.com/bcb420-2025/Koji_Wong/blob/main/A2_KojiWong/A2_KojiWong.html">A2 HTML</a>
+
+
 <!-- Footnotes -->
 =Notes and References=
 <references />
