@@ -1,5 +1,18 @@
 # GSEA Assignment
 
+## Questions
+
+1. Explain the reasons for using each of the above parameters.
+1. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+1. What is its pvalue, ES, NES and FDR associated with it.
+1. How many genes in its leading edge?
+1. What is the top gene associated with this geneset.
+
+| Geneset  | ES | pvalue  | NES  | FDR | #genes leading edge | top gene | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| HALLMARK_EPITHELIAL MESENCHYMAL_TRANSITION (mesenchymal) | 0.86477774 | 0.0  | 2.5755174  | 0.0  | 81 | [FBN1](https://ensembl.org/Search/Results?q=FBN1) |
+| HALLMARK_INTERFERON ALPHA_RESPONSE (immunoreactive)  | -0.8557666  | 0.0  | -2.9835997  | 0.0  | 79 - 21 = 58 | [GBP4](https://ensembl.org/Search/Results?q=GBP4) |
+
 [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
 maximum geneset size of 200
@@ -19,15 +32,3 @@ Enrichment plot for top mesenchymal geneset
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f73e2542-b1fd-44fc-b6c7-97c9744b5ff6" />
 top genesets for negative (immunoreactive)
 
-## Questions
-
-1. Explain the reasons for using each of the above parameters.
-1. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-1. What is its pvalue, ES, NES and FDR associated with it.
-1. How many genes in its leading edge?
-1. What is the top gene associated with this geneset.
-
-| Geneset  | ES | pvalue  | NES  | FDR | #genes leading edge | top gene | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| HALLMARK_EPITHELIAL MESENCHYMAL_TRANSITION (mesenchymal) | 0.86477774 | 0.0  | 2.5755174  | 0.0  | 81 | [FBN1](https://ensembl.org/Search/Results?q=FBN1) |
-| HALLMARK_INTERFERON ALPHA_RESPONSE (immunoreactive)  | -0.8557666  | 0.0  | -2.9835997  | 0.0  | 21 | [PROCR](https://ensembl.org/Search/Results?q=PROCR) |
