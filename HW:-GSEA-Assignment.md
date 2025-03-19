@@ -21,14 +21,24 @@
 
 ## running GSEAPreranked
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/91b16959-9b24-41c7-bb89-568e5823dbdf" />
+
+parameters for running
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d6dbfbe0-2680-4eb4-b709-5605563d544b" />
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/37cdabae-9ce2-485b-b0f4-5647bc86eb8f" />
+
 top genesets for positive (mesenchymal)
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/319e9b95-fa57-4112-b7fb-cd5d82717d41" />
+
 Enrichment plot for top mesenchymal geneset
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c583a45a-06d7-4201-8750-954aa715ba99" />
+
+Enrichment plot for top immunoreactive geneset
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f73e2542-b1fd-44fc-b6c7-97c9744b5ff6" />
+
 top genesets for negative (immunoreactive)
 
