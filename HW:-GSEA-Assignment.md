@@ -1,1 +1,19 @@
 # GSEA Assignment
+
+[mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
+maximum geneset size of 200
+minimum geneset size of 15
+gene set permutation
+
+## running GSEAPreranked
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/91b16959-9b24-41c7-bb89-568e5823dbdf" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d6dbfbe0-2680-4eb4-b709-5605563d544b" />
+
+## Questions
+
+1. Explain the reasons for using each of the above parameters.
+1. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+1. What is its pvalue, ES, NES and FDR associated with it.
+1. How many genes in its leading edge?
+1. What is the top gene associated with this geneset.
