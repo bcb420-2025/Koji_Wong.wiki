@@ -10,6 +10,15 @@ gene set permutation
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/91b16959-9b24-41c7-bb89-568e5823dbdf" />
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d6dbfbe0-2680-4eb4-b709-5605563d544b" />
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/37cdabae-9ce2-485b-b0f4-5647bc86eb8f" />
+top genesets for positive (mesenchymal)
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/319e9b95-fa57-4112-b7fb-cd5d82717d41" />
+Enrichment plot for top mesenchymal geneset
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f73e2542-b1fd-44fc-b6c7-97c9744b5ff6" />
+top genesets for negative (immunoreactive)
+
 ## Questions
 
 1. Explain the reasons for using each of the above parameters.
@@ -17,3 +26,8 @@ gene set permutation
 1. What is its pvalue, ES, NES and FDR associated with it.
 1. How many genes in its leading edge?
 1. What is the top gene associated with this geneset.
+
+| Geneset  | ES | pvalue  | NES  | FDR | #genes leading edge | top gene | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION (mesenchymal) | 0.86477774 | 0.0  | 2.5755174  | 0.0  | 81 | [FBN1](https://ensembl.org/Search/Results?q=FBN1) |
+| HALLMARK_INTERFERON_ALPHA_RESPONSE (immunoreactive)  | -0.8557666  | 0.0  | -2.9835997  | 0.0  | 21 | [PROCR](https://ensembl.org/Search/Results?q=PROCR) |
