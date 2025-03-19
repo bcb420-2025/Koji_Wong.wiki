@@ -2,7 +2,7 @@
 
 ## Questions
 
-1. Explain the reasons for using each of the above parameters.
+1. Explain the reasons for using each of the above parameters. geneset size determines how large the returned genesets are. By setting the max to 200 we get genesets that aren't too large and setting to 15 we have a higher floor for including genesets.
 1. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 1. What is its pvalue, ES, NES and FDR associated with it.
 1. How many genes in its leading edge?
@@ -13,11 +13,11 @@
 | HALLMARK_EPITHELIAL MESENCHYMAL_TRANSITION (mesenchymal) | 0.86477774 | 0.0  | 2.5755174  | 0.0  | 81 | [FBN1](https://ensembl.org/Search/Results?q=FBN1) |
 | HALLMARK_INTERFERON ALPHA_RESPONSE (immunoreactive)  | -0.8557666  | 0.0  | -2.9835997  | 0.0  | 79 - 21 = 58 | [GBP4](https://ensembl.org/Search/Results?q=GBP4) |
 
-[mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
-genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
-maximum geneset size of 200
-minimum geneset size of 15
-gene set permutation
+- [mesenchymal vs immuno rank fileLinks to an external site.](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
+- genesets from the [baderlab genesetLinks to an external site.](http://download.baderlab.org/EM_Genesets/) collection from January 1, 2025 containing GO biological process, no IEA and pathways.
+- maximum geneset size of 200
+- minimum geneset size of 15
+- gene set permutation
 
 ## running GSEAPreranked
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/91b16959-9b24-41c7-bb89-568e5823dbdf" />
