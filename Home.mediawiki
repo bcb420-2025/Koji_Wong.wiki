@@ -30,6 +30,7 @@ __TOC__
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Cleaning-Dataset">A1 - Cleaning Dataset</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Differential-Expression">A2 - Differential Gene Expression</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Learning-Gprofiler">HW: Learning GProfiler</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/HW:-GSEA-Assignment">HW: GSEA Assignment</a>
 ----
 
 =Assignments=
