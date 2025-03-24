@@ -31,6 +31,8 @@ __TOC__
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Differential-Expression">A2 - Differential Gene Expression</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/Learning-Gprofiler">HW: Learning GProfiler</a>
 #<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/HW:-GSEA-Assignment">HW: GSEA Assignment</a>
+#<a href="https://github.com/bcb420-2025/Koji_Wong/wiki/A3-%E2%80%90-Dataset-Pathway-and-Network-Analysis">A3 - Dataset Pathway and Network Analysis</a>
+
 ----
 
 =Assignments=
