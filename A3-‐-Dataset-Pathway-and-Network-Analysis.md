@@ -1,5 +1,9 @@
 # A3 - Dataset Pathway and Network Analysis
 
+## Enrichment Map Analysis
+- network of pathways as nodes and similar proteins as edges
+- can compare upregulated vs downregulated networks
+
 ## Cytoscape
 - open-source network analysis tool
 - can download apps in cytoscape app store
