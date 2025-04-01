@@ -13,9 +13,9 @@ Part 2
 
 
 Part 3
-- [ ] Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
-- [ ] Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
-- [ ] Add a post analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post analysis show?
+- [x] Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+- [x] Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
+- [x] Add a post analysis to your main network using specific transcription factors, microRNAs or drugs. Include the reason why you chose the specific miRs, TFs or drugs (i.e publications indicating that they might be related to your model). What does this post analysis show?
 
 
 ## Enrichment Map Analysis
