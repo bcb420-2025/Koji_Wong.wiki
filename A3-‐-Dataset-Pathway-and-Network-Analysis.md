@@ -9,7 +9,7 @@ Part 2
 - [x] Create an enrichment map - how many nodes and how many edges in the resulting map? What thresholds were used to create this map? Make sure to record all thresholds. Include a screenshot of your network prior to manual layout.
 - [x] Annotate your network - what parameters did you use to annotate the network. If you are using the default parameters make sure to list them as well.
 - [x] Make a publication ready figure - include this figure with proper legends in your notebook.
-- [ ] Collapse your network to a theme network. What are the major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
+- [x] Collapse your network to a theme network. What are the major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
 
 
 Part 3
