@@ -5,6 +5,9 @@
 - can compare upregulated vs downregulated networks
 
 ## Cytoscape
+- created the following network using auto annotate
+<img width="587" alt="image" src="https://github.com/user-attachments/assets/8d7a16bd-1c4e-4b1b-8cd7-efc6a57dfa16" />
+
 - added the following apps for enrichment map analysis
 <img width="410" alt="image" src="https://github.com/user-attachments/assets/dc46aef9-0141-47dc-a3f5-3f300695fc0d" />
 
