@@ -22,6 +22,20 @@ Part 3
 - network of pathways as nodes and similar proteins as edges
 - can compare upregulated vs downregulated networks
 
+## GSEA
+- gsea with min 15, max 200 and 1000 permutations.
+```
+  command <- paste("",gsea_jar,  
+                   "GSEAPreRanked -gmx", dest_gmt_file, 
+                   "-rnk" ,file.path(working_dir,rnk_file), 
+                   "-collapse false -nperm 1000 -scoring_scheme weighted", 
+                   "-rpt_label ",analysis_name,
+                   "  -plot_top_x 20 -rnd_seed 12345  -set_max 200",  
+                   " -set_min 15 -zip_report false ",
+                   " -out" ,output_dir, 
+                   " > gsea_output.txt",sep=" ")
+  system(command)
+```
 ## Cytoscape
 - created theme network using autoannotate summarize network
 ![image](https://github.com/user-attachments/assets/a8d2be56-50b7-4b74-a065-8bdf58efc4c2)
