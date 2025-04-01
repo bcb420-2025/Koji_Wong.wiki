@@ -5,6 +5,9 @@
 - can compare upregulated vs downregulated networks
 
 ## Cytoscape
+- created theme network using autoannotate summarize network
+![image](https://github.com/user-attachments/assets/a8d2be56-50b7-4b74-a065-8bdf58efc4c2)
+
 - created the following network using auto annotate
 <img width="587" alt="image" src="https://github.com/user-attachments/assets/8d7a16bd-1c4e-4b1b-8cd7-efc6a57dfa16" />
 
