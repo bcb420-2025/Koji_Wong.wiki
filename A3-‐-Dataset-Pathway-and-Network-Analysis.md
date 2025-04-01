@@ -5,6 +5,9 @@
 - can compare upregulated vs downregulated networks
 
 ## Cytoscape
+- added the following apps for enrichment map analysis
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/dc46aef9-0141-47dc-a3f5-3f300695fc0d" />
+
 - open-source network analysis tool
 - can download apps in cytoscape app store
 - basic navigation from lecture cytoscape tutorial 2
